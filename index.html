@@ -1,0 +1,27 @@
+
+<html lang="zh-Hant">
+<body>
+<script>
+   function showButton(buttonkey) {
+        startPauseIcon.innerText = "||";
+      } else {
+         startPauseBtn.className = "btn btn-start w-full text-lg":
+         startPauseText.innerText = elapsedTime > 0 "繼續":"開始";
+         startPauseIcon.innerText =">"
+      }
+   }
+   
+   // 事件監聽
+   startPauseBtn.addEventListener("click", ()=>{ 1
+        if(!isRunning) {
+          start();
+        } else {
+            pause();
+        }
+   });
+   
+   resetBtn.addEventListener("click", reset);
+   lapBtn.addEventListener("click", lap);
+</script>
+</body>
+</html>
